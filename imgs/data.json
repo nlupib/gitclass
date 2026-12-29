@@ -391,18 +391,18 @@
   },
   {
     "id": 27,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "Nasir Yousuf",
+    "about": "Full-Stack Developer | MERN Stack | Lifelong Learner",
+    "education": "BA (Hons) in English Literature (2nd Year, In Progress)",
     "address": {
-      "street": "",
-      "city": "",
-      "state": "",
-      "zip": "",
+      "street": "03",
+      "city": "Sirajganj",
+      "state": "Rajshahi",
+      "zip": "6730",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": "https://github.com/Nasir-Yousuf",
+    "image": "nasir-yousuf-27.jpg"
   },
   {
     "id": 28,
