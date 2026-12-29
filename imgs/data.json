@@ -301,7 +301,7 @@
   },
   {
     "id": 20,
-    "name": "",
+    "name": "sopna",
     "about": "",
     "education": "",
     "address": {
@@ -311,8 +311,8 @@
       "zip": "",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": "sopna-cpu",
+    "image": "2jpj.jpeg"
   },
   {
     "id": 21,
