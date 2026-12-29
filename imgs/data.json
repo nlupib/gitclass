@@ -121,18 +121,18 @@
   },
   {
     "id": 9,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "MD Raisul Islam Rimon",
+    "about": ":)",
+    "education": "BSc",
     "address": {
-      "street": "",
-      "city": "",
+      "street": "Savar",
+      "city": "Dhaka",
       "state": "",
-      "zip": "",
+      "zip": "1212",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": ":)",
+    "image": "https://i.postimg.cc/yxbLdH3Y/tiktok-disney-12-409f2e3d.jpg"
   },
   {
     "id": 10,
