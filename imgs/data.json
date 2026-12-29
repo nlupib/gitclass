@@ -106,18 +106,18 @@
   },
   {
     "id": 8,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "Golam Azam",
+    "about": "I am full stack developer. I work on Laravel, React, Flutter, MySQL, Oracle, Mongodb and many mores.",
+    "education": "BSc in CSE",
     "address": {
-      "street": "",
-      "city": "",
-      "state": "",
-      "zip": "",
+      "street": "Rabitapara",
+      "city": "Cox's Bazar",
+      "state": "Chittagong",
+      "zip": "4700",
       "country": "Bangladesh"
     },
     "github_name": "",
-    "image": "img_02.jpg"
+    "image": "me.jpg"
   },
   {
     "id": 9,
@@ -155,11 +155,11 @@
     "about": "I am a passionate Full Stack Web Developer with an interest in building modern, responsive, and user-friendly websites. I enjoy learning new technologies and developing web applications using PHP, Laravel, JavaScript, and React JS.",
     "education": "Diploma in Web Application and Web Development, National Institute of Youth Development (NIYD), Savar, Dhaka.",
     "address": {
-    "street": "Dairy Farm",
-    "city": "Savar",
-    "state": "Dhaka",
-    "zip": "1341",
-    "country": "Bangladesh"
+      "street": "Dairy Farm",
+      "city": "Savar",
+      "state": "Dhaka",
+      "zip": "1341",
+      "country": "Bangladesh"
     },
     "github_name": "",
     "image": "img_11.png"
