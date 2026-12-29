@@ -27,7 +27,7 @@
       "country": "Bangladesh"
     },
     "github_name": "",
-    "image": "img_02.jpg"
+    "image": ""
   },
   {
     "id": 3,
@@ -253,21 +253,20 @@
     },
     "github_name": "",
     "image": "img_02.jpg"
-  },
-  {
+  }
     "id": 18,
-    "name": "",
-    "about": "",
+    "name": "Niyajul Emon Shishir",
+    "about": "apner moto den",
     "education": "",
     "address": {
       "street": "",
       "city": "",
-      "state": "",
+      "state": "aa",
       "zip": "",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": "niyazshishir",
+    "image": "Niyaz__From_Design_to_Development_1_optimized_1000.png"
   },
   {
     "id": 19,
