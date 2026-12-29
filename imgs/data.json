@@ -136,18 +136,18 @@
   },
   {
     "id": 9,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "MD Raisul Islam Rimon",
+    "about": "Developer | Turning Visions into Interactive Experiences",
+    "education": "BSc in CSE (National University) | MSc in Computer Science (Jahangirnagar University-running)",
     "address": {
-      "street": "",
-      "city": "",
+      "street": "Savar",
+      "city": "Dhaka",
       "state": "",
-      "zip": "",
+      "zip": "1212",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": "RaisulislamRimon",
+    "image": "../team/images09.jpg"
   },
   {
     "id": 10,
