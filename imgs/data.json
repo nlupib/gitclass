@@ -331,18 +331,18 @@
   },
   {
     "id": 23,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "Sourov Sarker",
+    "about": "I am full stack developer. I work on Laravel, React, Flutter, MySQL, Oracle, Mongodb and many mores.",
+    "education": "Diploma in Web Application & Development",
     "address": {
       "street": "",
-      "city": "",
-      "state": "",
-      "zip": "",
+      "city": "Sirajgonj",
+      "state": "Rajshahi",
+      "zip": "6600",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": "whoissowrov",
+    "image": "sourov.jpg"
   },
   {
     "id": 24,
