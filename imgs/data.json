@@ -301,18 +301,18 @@
   },
   {
     "id": 21,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "Md. Al-amin",
+    "about": "I am full stack developer. I work on HTML, CSS ,Javascript ,PHP, Laravel, React, MySQL",
+    "education": "B.sc in CSE ",
     "address": {
-      "street": "",
-      "city": "",
-      "state": "",
-      "zip": "",
+      "street": "Medical Road",
+      "city": "Dhaka",
+      "state": "Gazipur",
+      "zip": "1751",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": "Alaminhsn",
+    "image": "alamin.png"
   },
   {
     "id": 22,
