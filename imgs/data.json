@@ -271,18 +271,18 @@
   },
   {
     "id": 19,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "Jahidul Hossen Jahid",
+    "about": "I am full stack developer. I work on Laravel, React, Flutter, MySQL, Oracle, Mongodb and many mores.",
+    "education": "BBA(Management),",
     "address": {
-      "street": "",
-      "city": "",
-      "state": "",
-      "zip": "",
+      "street": "144 Basabo",
+      "city": "Hemaitpur",
+      "state": "Babna",
+      "zip": "6600",
       "country": "Bangladesh"
     },
-    "github_name": "",
-    "image": "img_02.jpg"
+    "github_name": "jahidhassan2k27",
+    "image": "image-jahid.png"
   },
   {
     "id": 20,
