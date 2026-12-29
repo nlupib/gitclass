@@ -42,7 +42,7 @@
       "country": "Bangladesh"
     },
     "github_name": "",
-    "image": "img_02.jpg"
+    "image": "img_03.jpg"
   },
   {
     "id": 4,
@@ -211,18 +211,18 @@
   },
   {
     "id": 15,
-    "name": "",
-    "about": "",
-    "education": "",
+    "name": "Mahfuz",
+    "about": "Trying to learn programming",
+    "education": "H.S.C",
     "address": {
       "street": "",
-      "city": "",
-      "state": "",
+      "city": "Narsingdi",
+      "state": "Dhaka",
       "zip": "",
       "country": "Bangladesh"
     },
     "github_name": "",
-    "image": "img_02.jpg"
+    "image": "pic-b.png"
   },
   {
     "id": 16,
