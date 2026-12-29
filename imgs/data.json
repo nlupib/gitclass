@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "name": "Bipul Chandra Dev Nath",
+    "name": "Tahmid Quyum",
     "about": "I am full stack developer. I work on Laravel, React, Flutter, MySQL, Oracle, Mongodb and many mores.",
     "education": "M.Sc(mathematics), M.Eng(ICT)",
     "address": {
@@ -12,7 +12,7 @@
       "country": "Bangladesh"
     },
     "github_name": "nlupib",
-    "image": "img_01.jpg"
+    "image": "Tahmid.jpeg"
   },
   {
     "id": 2,
